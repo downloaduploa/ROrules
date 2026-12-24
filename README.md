@@ -11,7 +11,7 @@
 | Сервер | Папка в репозитории | Оглавление | Раздел на форуме | Законов |
 | --- | --- | --- | --- | ---: |
 | **Арбатский** | `laws/arbatskiy/` | [Оглавление (Арбатский)](laws/arbatskiy/README.md) | [Раздел 1471](https://forum.russia.online/forums/zakonodatel-naya-baza.1471/) | 24 |
-| **Тверской** | `laws/tverskoy/` | [Оглавление (Тверской)](laws/tverskoy/README.md) | [Раздел 1545](https://forum.russia.online/forums/zakonodatel-naya-baza.1545/) | 34 |
+| **Тверской** | `laws/tverskoy/` | [Оглавление (Тверской)](laws/tverskoy/README.md) | [Раздел 1545](https://forum.russia.online/forums/zakonodatel-naya-baza.1545/) | 33 |
 | **Кутузовский** | `laws/kutuzovskiy/` | [Оглавление (Кутузовский)](laws/kutuzovskiy/README.md) | [Раздел 1604](https://forum.russia.online/forums/zakonodatel-naya-baza.1604/) | 29 |
 | **Пресненский** | `laws/presnenskiy/` | [Оглавление (Пресненский)](laws/presnenskiy/README.md) | [Раздел 1652](https://forum.russia.online/forums/zakonodatel-naya-baza.1652/) | 29 |
 
