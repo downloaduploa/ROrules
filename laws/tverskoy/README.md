@@ -6,7 +6,7 @@
 
 - **Сервер:** Тверской
 - **Раздел форума:** https://forum.russia.online/forums/zakonodatel-naya-baza.1545/
-- **Всего документов:** 34
+- **Всего документов:** 33
 
 ## Список законов
 
@@ -38,7 +38,6 @@
 - [Федеральный закон № 7-ФЗ "О государственной охране"](./1375-federalnyy-zakon-7-fz-o-gosudarstvennoy-okhrane.md) — [тема на форуме](https://forum.russia.online/threads/federal-nyi-zakon-no-7-fz-o-gosudarstvennoi-okhrane.1375/)
 - [Федеральный закон № 8-ФЗ "О регулировании оружия, боеприпасов и специальных средств"](./1376-federalnyy-zakon-8-fz-o-regulirovanii-oruzhiya-boepripasov-i.md) — [тема на форуме](https://forum.russia.online/threads/federal-nyi-zakon-no-8-fz-o-regulirovanii-oruzhiya-boyepripasov-i-spetsial-nykh-sredstv.1376/)
 - [Федеральный закон №16-ФЗ “О Федеральной Службе Войск Национальной Гвардии”](./26674-federalnyy-zakon-16-fz-o-federalnoy-sluzhbe-voysk-natsionaln.md) — [тема на форуме](https://forum.russia.online/threads/federal-nyi-zakon-no16-fz-o-federal-noi-sluzhbe-voisk-natsional-noi-gvardii.26674/)
-- [Федеральный Конституционный закон “О Конституционном Собрании России Онлайн”](./36635-federalnyy-konstitutsionnyy-zakon-o-konstitutsionnom-sobrani.md) — [тема на форуме](https://forum.russia.online/threads/federal-nyi-konstitutsionnyi-zakon-o-konstitutsionnom-sobranii-rossii-onlain.36635/)
 - [Федеральный конституционный закон № 1-ФКЗ "О Правительстве"](./1185-federalnyy-konstitutsionnyy-zakon-1-fkz-o-pravitelstve.md) — [тема на форуме](https://forum.russia.online/threads/federal-nyi-konstitutsionnyi-zakon-no-1-fkz-o-pravitel-stve.1185/)
 - [Федеральный конституционный закон № 2-ФКЗ "О Государственной Думе Федерального Собрания РО"](./14682-federalnyy-konstitutsionnyy-zakon-2-fkz-o-gosudarstvennoy-du.md) — [тема на форуме](https://forum.russia.online/threads/federal-nyi-konstitutsionnyi-zakon-no-2-fkz-o-gosudarstvennoi-dume-federal-nogo-sobraniya-ro.14682/)
 - [Федеральный конституционный закон № 3-ФКЗ "О вводимых правовых режимах"](./1202-federalnyy-konstitutsionnyy-zakon-3-fkz-o-vvodimykh-pravovyk.md) — [тема на форуме](https://forum.russia.online/threads/federal-nyi-konstitutsionnyi-zakon-no-3-fkz-o-vvodimykh-pravovykh-rezhimakh.1202/)
