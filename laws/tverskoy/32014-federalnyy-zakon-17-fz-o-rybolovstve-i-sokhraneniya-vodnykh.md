@@ -6,7 +6,7 @@ original_title: "Федеральный закон № 17-ФЗ \"О рыболо
 section_id: "1545"
 thread_id: "32014"
 url: "https://forum.russia.online/threads/federal-nyi-zakon-no-17-fz-o-rybolovstve-i-sokhraneniya-vodnykh-biologicheskikh-resursov.32014/"
-last_synced: "2026-12-17 15:41:50"
+last_synced: "2027-01-02 08:11:55"
 ---
 
 # [Тверской] Федеральный закон № 17-ФЗ "О рыболовстве и сохранения водных биологических ресурсов"
@@ -98,6 +98,6 @@ last_synced: "2026-12-17 15:41:50"
 1.** Незаконно добытые (выловленные) водные биоресурсы и рыбная продукция из них подлежат безвозмездному изъятию или конфискации сотрудниками органов внутренних дел, зафиксировавших факт нарушения настоящего Федерального закона.
 **2.** Безвозмездно изъятые или конфискованные водные биоресурсы, подлежат незамедлительному уничтожению.
 
-Принят Государственной Думой 01 октября 2026 года
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\Принят Государственной Думой 01 октября 2026 года
 
-Подписан Премьер-Министром РО 02 октября 2026 года
+Подписан Премьер-Министром РО 02 октября 2026 года\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]\[/FONT\]
